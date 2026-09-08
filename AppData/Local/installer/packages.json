@@ -98,6 +98,7 @@
       "extras/revouninstaller",
       "extras/telegram",
       "versions/thorium-avx2",
+      "extras/ventoy",
       "extras/vifm",
       "extras/vlc",
       "extras/vscode",
