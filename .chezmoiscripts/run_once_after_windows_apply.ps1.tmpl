@@ -13,7 +13,7 @@
     Profile choice is read from %TEMP%\dotfiles-profile-choice.txt (written by setup.ps1).
     If missing (manual chezmoi apply), prompts once and saves the answer.
 
-    Manifest: %USERPROFILE%\.local\share\chezmoi\AppData\Local\installer\managed-pkgs.json
+    Manifest: %LOCALAPPDATA%\chezmoi\managed-pkgs.json
 #>
 
 Set-StrictMode -Version Latest
@@ -83,7 +83,7 @@ function Get-ShortName { param([string]$pkg) return ($pkg -split '/')[-1].ToLowe
 # for auto-uninstall. Packages the user installed manually are never touched.
 # ==============================================================================
 
-$MANIFEST_PATH = "$env:USERPROFILE\.local\share\chezmoi\AppData\Local\installer\managed-pkgs.json"
+$MANIFEST_PATH = "$env:LOCALAPPDATA\chezmoi\managed-pkgs.json"
 
 function Get-Manifest {
     if (Test-Path $MANIFEST_PATH) {
