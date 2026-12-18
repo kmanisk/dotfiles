@@ -1,4 +1,4 @@
-# Ensure Terminal-Icons module is installed before importing
+﻿# Ensure Terminal-Icons module is installed before importing
 # now Everything is fixed as per my need for god sake don't chagne or break
 # after this
 #if (-not (Get-Module -ListAvailable -Name Terminal-Icons)) {
@@ -313,16 +313,16 @@ function Show-PathValues {
 # Create an alias for the function
 Set-Alias -Name spath -Value Show-PathValues
     if (Get-Command bat -ErrorAction SilentlyContinue) {
-        Set-Alias -Name cat -Value bat
+        Set-Alias -Name cat -Value bat -Option AllScope -Force
     }
     else{
-        Set-Alias -Name cat -Value cat
+        Set-Alias -Name cat -Value cat -Option AllScope -Force
     }
 #
 #function cat {
 #    if (Get-Command bat -ErrorAction SilentlyContinue) {
 #        #bat @Args
-#        Set-Alias -Name cat -Value bat
+#        Set-Alias -Name cat -Value bat -Option AllScope -Force
 #    } else {
 #        #Get-Content @Args
 #    }
@@ -513,10 +513,10 @@ Function flist {
     Select-Object Name
 }
 if (Get-Command lsd -ErrorAction SilentlyContinue) {
-    Set-Alias ls lsd
+    Set-Alias ls lsd -Option AllScope -Force
 }
 else {
-    Set-Alias ls Get-ChildItem
+    Set-Alias ls Get-ChildItem -Option AllScope -Force
 }
 #Remove-Item Alias:zi -ErrorAction SilentlyContinue
 function shutit {
@@ -1180,11 +1180,11 @@ Function cpyfile {
 }
 
 
-Set-Alias ps Get-Process
-Set-Alias rm Remove-Item
+Set-Alias ps Get-Process -Option AllScope -Force
+Set-Alias rm Remove-Item -Option AllScope -Force
 Set-Alias cpy Copy-Item
-Set-Alias cls Clear-Host
-Set-Alias mv Move-Item
+Set-Alias cls Clear-Host -Option AllScope -Force
+Set-Alias mv Move-Item -Option AllScope -Force
 
 
 function cpycmd {

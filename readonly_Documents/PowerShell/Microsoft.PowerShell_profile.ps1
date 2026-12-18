@@ -1,4 +1,4 @@
-# Ensure Terminal-Icons module is installed before importing
+﻿# Ensure Terminal-Icons module is installed before importing
 # now Everything is fixed as per my need for god sake don't chagne or break
 # after this
 #if (-not (Get-Module -ListAvailable -Name Terminal-Icons)) {
@@ -628,10 +628,14 @@ function ff($name) {
     }
 }
 function uall {
+    Write-Host "== Updating Scoop & Buckets ==" -ForegroundColor Cyan
+    scoop update
+    Write-Host "`n== Updating Scoop Apps ==" -ForegroundColor Cyan
     scoop update *
+    Write-Host "`n== Cleaning up Old Versions ==" -ForegroundColor Cyan
     scoop cleanup *
-    # choco upgrade all
-    winget upgrade --all
+    Write-Host "`n== Updating Winget Packages ==" -ForegroundColor Cyan
+    winget upgrade --all --accept-source-agreements --accept-package-agreements
 }
 
 

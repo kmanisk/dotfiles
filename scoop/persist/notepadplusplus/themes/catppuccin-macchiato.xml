@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="Windows-1252"?>
-<NotepadPlus modelFileLastModifiedDate="20260612" modelDate="20260525">
+<NotepadPlus modelFileLastModifiedDate="20261111" modelDate="20261106">
     <LexerStyles>
         <LexerType name="java" desc="Java" ext="">
             <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="EE99A0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
@@ -1977,6 +1977,27 @@
             <WordsStyle name="STRING VERBATIM" styleID="20" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="STRING VERBATIM SPECIAL" styleID="21" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="STRING VERBATIM EOL" styleID="22" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+        </LexerType>
+        <LexerType name="fcST" desc="Structured Text" ext="">
+            <WordsStyle name="DEFAULT" styleID="0" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="KEYWORD" styleID="3" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
+            <WordsStyle name="TYPE" styleID="4" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" keywordClass="instre2" />
+            <WordsStyle name="FUNCTION" styleID="5" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" keywordClass="type1" />
+            <WordsStyle name="FUNCTION BLOCK" styleID="6" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="1" fontSize="" keywordClass="type2" />
+            <WordsStyle name="NUMBER" styleID="7" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="HEX NUMBER" styleID="8" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PRAGMA" styleID="9" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="OPERATOR" styleID="10" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="CHARACTER" styleID="11" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="12" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="DOUBLE-QUOTED STRING" styleID="13" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING EOL" styleID="14" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="IDENTIFIER" styleID="15" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="DATE AND TIME" styleID="16" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="VARIABLE" styleID="17" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" keywordClass="type3" />
+            <WordsStyle name="PRAGMA KEYWORD" styleID="18" fgColor="B8C0E0" bgColor="24273A" fontName="" fontStyle="0" fontSize="" keywordClass="type4" />
         </LexerType>
         <LexerType name="searchResult" desc="Search result" ext="">
             <WordsStyle name="Search Header" styleID="1" fgColor="EE99A0" bgColor="24273A" fontName="" fontStyle="1" fontSize="" />
